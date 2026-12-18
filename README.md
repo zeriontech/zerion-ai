@@ -53,6 +53,7 @@ Ecosystem partners that combine their product with the Zerion CLI. See [`partner
 | File | What it covers | Partner |
 |------|----------------|---------|
 | [`bankr.md`](./skills/zerion/partners/bankr.md) | Twitter/X-native trading bot patterns | [Bankr](https://bankr.bot) |
+| [`bitpont-usdc-target.md`](./skills/zerion/partners/bitpont-usdc-target.md) | Check an ETH reserve and a minimum USDC target against a swap quote | [Bitpont](https://www.bitpont.com/swap/ethereum/eth/usdc/) |
 | [`lifi-earn.md`](./skills/zerion/partners/lifi-earn.md) | Cross-chain yield routing | [Li.Fi](https://li.fi) |
 | [`monad-addresses.md`](./skills/zerion/partners/monad-addresses.md) | Canonical Monad mainnet contract addresses for `zerion agent create-policy --allowlist` lockdown | [Monad](https://monad.xyz) |
 | [`moonpay-onramp.md`](./skills/zerion/partners/moonpay-onramp.md) | Buy crypto with card or bank transfer via MoonPay, then trade with Zerion | [MoonPay](https://moonpay.com) |
